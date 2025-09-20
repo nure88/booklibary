@@ -1,0 +1,28 @@
+{
+  "books": [
+    {
+      "id": "1555",
+      "image": "https://images.unsplash.com/photo-1541963463532-d68292c34b19?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Ym9va3xlbnwwfHwwfHx8MA%3D%3D",
+      "title": "book title 2",
+      "discription": "A book description, or blurb, is a compelling summary of a book's content, designed to hook potential readers and drive sales by highlighting the plot, characters, setting, and benefits of reading the book."
+    },
+    {
+      "id": "63f7",
+      "image": "https://images.unsplash.com/photo-1491841573634-28140fc7ced7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGJvb2t8ZW58MHx8MHx8fDA%3D",
+      "title": "book title 3",
+      "discription": "Know Your Audience: Understand who you are trying to reach and tailor the description to them. "
+    },
+    {
+      "id": "c7f1",
+      "image": "https://cdn.pixabay.com/photo/2018/01/17/18/43/book-3088775_640.jpg",
+      "title": "books title 3",
+      "discription": "Keep it Short: Aim for a length of 150-250 words, spread across a few paragraphs. "
+    },
+    {
+      "id": "5a76",
+      "image": "https://cdn.pixabay.com/photo/2015/12/04/09/13/leaves-1076307_640.jpg",
+      "title": "book title 5",
+      "discription": "Write in the Third Person: Maintain a professional and objective tone. "
+    }
+  ]
+}
